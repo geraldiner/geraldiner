@@ -10,8 +10,8 @@ Outside of coding, I also enjoy video games, crochet, and all things that spark 
 
 ## 🏃 Currently
 
-- Working as a Software Engineer at Nom Nom
-- Exploring frontend frameworks
+- Powering Vibrant Nutrition for pets at Nom Nom
+- Cultivating intentional accessibility into my development practice
 - Learning Figma to create design systems and UIs (from a long-time Adobe user)
 
 ## 🚀 Recent Projects
